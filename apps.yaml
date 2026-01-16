@@ -1,0 +1,218 @@
+---
+#hello_world:
+#  module: dimmerheater
+#  class: HelloWorld
+
+# airco_zolder:
+#   module: thermostat
+#   class: Thermostat
+#   mode_list:
+#     - cool
+#     - fan_only
+#     - 'off'
+#     - heat
+#   mode_start_id: 203
+#   page: 5
+#   entity_id: "climate.zolder_room_temperature"
+#   temp_setpoint_major: 202
+#   temp_setpoint_minor: 208
+#   temp_actual: 209
+#   slider_range: [10, 30]
+#   slider_id: 201
+#   device_topic: plate_desk
+
+#speaker_zolder:
+#  module: snapcastspeaker
+#  class: SnapcastSpeaker
+#  source_list:
+#    - Music
+#    - Notify
+#    - Mixed
+#  source_start_id: 210
+#  page: 1
+#  entity_id: media_player.snapcast_client_living
+#  device_topic: plate_desk
+#  volume_up_button_id: 25
+#  volume_down_button_id: 23
+#mpd_music:
+#  module: mediaplayer
+#  class: MediaPlayer
+#  page: 1
+#  entity_id: media_player.jukebox
+#  device_topic: plate_desk
+#  next_button_id: 62
+#  pause_button_id: 24
+#  prev_button_id: 60
+#  multiline_id: 6
+#  progress_bar_id: 27
+#  progress_bar_max: 80
+
+#clock_plate_desk:
+#        topic: "hasp/plate_desk/command/p0b8.text"
+#powerconsumers_desk:
+#  module: powerconsumers
+#  class: PowerConsumers
+#  lwt_topic: hasp/plate_desk/LWT
+#  device_topic: plate_desk
+#  widget_start_id: 42
+#  page: 2
+#  widgets: 4
+#  sensors: &power_sensors
+#    sensor.sdm120_2_power: Airco
+#    sensor.warmtepomp_int_power: WP Weerstand
+#    sensor.sdm120_1_power: Warmtepomp
+#    sensor.tuinhuis_power: Tuinhuis
+#    sensor.car_solar_power_2: Laadpaal Zon
+#    sensor.car_grid_power_2: Laadpaal Net
+#    sensor.nikoplug_power: Ventilatie
+#    sensor.badkamer_chauffage_power: Badkamer
+#    sensor.kitchen_1_power: Keuken-ww
+#    sensor.kitchen_2_power: Keuken l
+#    sensor.droogkast_power: Droogkast
+#    sensor.wasmachine_power: Wasmachine
+#    sensor.veranda_power: Veranda
+#    sensor.fornuis_power: Kookvuur
+#    sensor.oven_power: Oven
+#    sensor.berging_power: Diepvries
+#  force_bar_color:
+#    "Laadpaal Zon": "#008b8b"
+#
+#powerconsumers_round1:
+#  module: powerconsumers
+#  class: PowerConsumers
+#  lwt_topic: hasp/round1/LWT
+#  device_topic: round1
+#  widget_start_id: 42
+#  page: 2
+#  widgets: 4
+#  sensors: *power_sensors
+#  force_bar_color:
+#    "Laadpaal Zon": "#008b8b"
+# powerdial_round3:
+#   module: powerdial
+#   class: PowerDial
+#   lwt_topic: hasp/round3/LWT
+#   device_topic: round3
+#   page: 0
+#   arcs:
+#     - ids: [17,18,20]
+#       sensors:
+#       - [sensor.solaredge_ac_power, 1, "#00ff00"]
+#       - [sensor.electricity_meter_power_consumption, 1000, "#ff0000"]
+#       - [sensor.total_power_consumption, 1, "#ffff00"]
+#     - ids: [19, 25]
+#       complement: true
+#       sensors:
+#        -  [sensor.electricity_meter_power_production, 1000, "#ff00ff"]
+#        -  [sensor.car_solar_power_2, 1, "#008b8b"]
+#   scale: 10000
+#
+
+# airco_zolder:
+#   module: thermostat
+#   class: Thermostat
+#   mode_list:
+#     - cool
+#     - fan_only
+#     - 'off'
+#     - heat
+#   mode_start_id: 203
+#   page: 9
+#   entity_id: "climate.zolder_room_temperature"
+#   temp_setpoint_major: 202
+#   temp_setpoint_minor: 208
+#   temp_actual: 209
+#   device_topic: openhaspsdl
+#   button_up_id: 210
+#   button_down_id: 211
+
+
+# mpd_music_round3:
+#   module: mediaplayer
+#   class: MediaPlayer
+#   page: 4
+#   entity_id: media_player.jukebox
+#   device_topic: round3
+#   multiline_id: 6
+#   progress_bar_id: 27
+#   pause_button_id: 24
+#   prev_button_id: 60
+#   next_button_id: 62
+#   progress_bar_max: 80
+#   maximum_number_of_characters: 26
+#
+# powerdial_round3_powerpage:
+#   module: powerdial
+#   class: PowerDial
+#   lwt_topic: hasp/round3/LWT
+#   device_topic: round3
+#   use_random_values: true
+#   page: 2
+#   arcs:
+#     - ids: [17,18]
+#       sensors:
+#       - [sensor.solaredge_ac_power, 1, "#00ff00"]
+#       - [sensor.electricity_meter_power_consumption, 1000, "#ff0000"]
+#     - ids: [13]
+#       sensors:
+#       - [sensor.total_power_consumption, 1, "#ffff00"]
+#     - ids: [19, 25]
+#       complement: true
+#       sensors:
+#        -  [sensor.electricity_meter_power_production, 1000, "#ff00ff"]
+#        -  [sensor.car_solar_power_2, 1, "#1affff"]
+#   scale: 10000
+#
+# circle_arrange_floor0_round1:
+#   module: circlearrange
+#   class: CircleArrange
+#   lwt_topic: hasp/round1/LWT
+#   device_topic: round1
+#   page: 7
+#   screen_diameter: 480
+#   edge_clearance: 70
+#   widget_diameter: 80
+#   text_font_size: 32
+#   offsets: [0,  -5]
+#   widgets:
+#    - 10
+#    - 11
+#    - 12
+#    - 13
+#    - 14
+#    - 15
+# dropdown_radio_round1:
+#   module: widgetactions
+#   class: DropDownScripts
+#   lwt_topic: hasp/round1/LWT
+#   device_topic: round1
+#   page: 4
+#   dropdown_id: 10
+#   start_button_id: 11
+#   input_select_entity: input_select.radio_station
+#   script_entity: script.start_selected_radio
+#   script_arguments:
+#     device: "Living"
+#     stream: "{{ states('input_select.radio_station') }}"
+#
+airco_zolder_round3:
+  device_topic: round3
+  lwt_topic: hasp/round3/LWT
+  page: 21
+  <<: &airco_zolder
+    module: thermostat
+    class: Thermostat
+    mode_list:
+      - cool
+      - fan_only
+      - 'off'
+      - heat
+    mode_start_id: 203
+    entity_id: "climate.zolder_room_temperature"
+    temp_setpoint_major: 202
+    temp_setpoint_minor: 208
+    temp_actual: 209
+    button_up_id: 210
+    button_down_id: 211
+
+
